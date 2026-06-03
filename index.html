@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Women Entrepreneurship: Challenges and Solutions</title>
+
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind config (optional: custom colors/fonts) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fdf2f8',
+              100: '#fce7f3',
+              200: '#fbcfe8',
+              300: '#f9a8d4',
+              400: '#f472b6',
+              500: '#ec4899',
+              600: '#db2777',
+              700: '#be185d',
+              800: '#9d174d',
+              900: '#831843',
+            },
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Open Graph (share-friendly) -->
+  <meta property="og:title" content="Women Entrepreneurship: Challenges and Solutions" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta property="og:description" content="A single-page, Tailwind-powered site covering importance, challenges, examples, initiatives, and solutions." />
+  <meta name="description" content="A single-page, Tailwind-powered site covering importance, challenges, examples, initiatives, and solutions." />
+</head>
+
+<body class="bg-white text-gray-900 antialiased transition-colors duration-300">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60 border-b">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#" class="flex items-center gap-2">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-md bg-brand-600 text-white font-bold">WE</span>
+          <span class="font-semibold tracking-tight">Women Entrepreneurship</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#intro" class="text-sm hover:text-brand-600">Introduction</a>
+          <a href="#importance" class="text-sm hover:text-brand-600">Importance</a>
+          <a href="#challenges" class="text-sm hover:text-brand-600">Challenges</a>
+          <a href="#examples" class="text-sm hover:text-brand-600">Modern Examples</a>
+          <a href="#initiatives" class="text-sm hover:text-brand-600">Initiatives</a>
+          <a href="#solutions" class="text-sm hover:text-brand-600">Solutions</a>
+          <a href="#prototype" class="text-sm hover:text-brand-600">Prototype</a>
+          <a href="#contact" class="text-sm hover:text-brand-600">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" class="inline-flex items-center rounded-md border px-3 py-1.5 text-sm hover:bg-gray-50">
+            Dark
+          </button>
+          <button id="menuBtn" class="md:hidden inline-flex items-center rounded-md border p-2 hover:bg-gray-50" aria-label="Open Menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t">
+      <div class="space-y-1 px-4 py-3">
+        <a href="#intro" class="block text-sm py-2">Introduction</a>
+        <a href="#importance" class="block text-sm py-2">Importance</a>
+        <a href="#challenges" class="block text-sm py-2">Challenges</a>
+        <a href="#examples" class="block text-sm py-2">Modern Examples</a>
+        <a href="#initiatives" class="block text-sm py-2">Initiatives</a>
+        <a href="#solutions" class="block text-sm py-2">Solutions</a>
+        <a href="#prototype" class="block text-sm py-2">Prototype</a>
+        <a href="#contact" class="block text-sm py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="py-16 sm:py-24 grid gap-8 lg:grid-cols-2 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">
+            Women Entrepreneurship: Challenges and Solutions
+          </h1>
+          <p class="mt-4 text-lg text-gray-700">
+            A practical overview of the importance, barriers, role models, and actionable strategies to empower women-led ventures.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#intro" class="inline-flex items-center rounded-md bg-brand-600 px-4 py-2 text-white shadow hover:bg-brand-700">Get started</a>
+            <a href="#solutions" class="inline-flex items-center rounded-md border px-4 py-2 hover:bg-gray-50">See solutions</a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="rounded-2xl bg-gradient-to-br from-brand-100 to-brand-300 p-1">
+            <div class="rounded-2xl bg-white p-6">
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex h-6 w-6 items-center justify-center rounded-md bg-brand-600 text-white text-xs">1</span>
+                  <div>
+                    <p class="font-semibold">Innovation</p>
+                    <p class="text-sm text-gray-700">Women-led ventures diversify ideas and catalyze new markets.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex h-6 w-6 items-center justify-center rounded-md bg-brand-600 text-white text-xs">2</span>
+                  <div>
+                    <p class="font-semibold">Inclusion</p>
+                    <p class="text-sm text-gray-700">Entrepreneurship expands economic participation and opportunity.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex h-6 w-6 items-center justify-center rounded-md bg-brand-600 text-white text-xs">3</span>
+                  <div>
+                    <p class="font-semibold">Impact</p>
+                    <p class="text-sm text-gray-700">From jobs to social outcomes, women founders move the needle.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="absolute -z-10 -top-10 -right-10 h-44 w-44 rounded-full bg-brand-200 blur-2xl opacity-60"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section id="intro" class="py-12 sm:py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold">Introduction</h2>
+      <p class="mt-3 text-gray-700">
+        Women entrepreneurship means women initiating, organizing, and managing businesses. It is vital for economic growth,
+        innovation, and social development. Women-led ventures bring diversity, creativity, and inclusive progress.
+      </p>
+    </div>
+  </section>
+
+  <!-- Importance -->
+  <section id="importance" class="py-12 sm:py-16 bg-gray-50">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold">Importance of women entrepreneurship</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Economic empowerment</p>
+          <p class="mt-2 text-sm text-gray-700">Raises incomes, reduces poverty, and strengthens communities.</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Innovation & diversity</p>
+          <p class="mt-2 text-sm text-gray-700">Improves problem-solving and product-market fit.</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Employment creation</p>
+          <p class="mt-2 text-sm text-gray-700">Supports job growth, especially for women.</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Social & environmental impact</p>
+          <p class="mt-2 text-sm text-gray-700">Drives ethical, sustainable business practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Challenges -->
+  <section id="challenges" class="py-12 sm:py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold">Existing challenges</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">Financial barriers</p>
+          <p class="mt-2 text-sm text-gray-700">Difficulty accessing loans and investment.</p>
+        </div>
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">Societal & cultural bias</p>
+          <p class="mt-2 text-sm text-gray-700">Discourages entrepreneurship and risk-taking.</p>
+        </div>
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">Networking & mentorship</p>
+          <p class="mt-2 text-sm text-gray-700">Limited access to supportive communities.</p>
+        </div>
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">Work–life balance</p>
+          <p class="mt-2 text-sm text-gray-700">Can lead to burnout without flexibility.</p>
+        </div>
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">Technology access</p>
+          <p class="mt-2 text-sm text-gray-700">Gaps in digital tools and skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modern Examples -->
+  <section id="examples" class="py-12 sm:py-16 bg-gray-50">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold">Modern examples of women entrepreneurs</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Falguni Nayar</p>
+          <p class="mt-2 text-sm text-gray-700">Founder of Nykaa (beauty and fashion e-commerce).</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Vani Kola</p>
+          <p class="mt-2 text-sm text-gray-700">Managing Director, Kalaari Capital (venture capitalist).</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Ghazal Alagh</p>
+          <p class="mt-2 text-sm text-gray-700">Co-founder of Mamaearth (toxin-free personal care).</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Whitney Wolfe Herd</p>
+          <p class="mt-2 text-sm text-gray-700">Founder of Bumble (women-first social/dating app).</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Richa Kar</p>
+          <p class="mt-2 text-sm text-gray-700">Co-founder of Zivame (taboo-breaking lingerie e-commerce).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Initiatives -->
+  <section id="initiatives" class="py-12 sm:py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold">Examples of supportive initiatives</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">Stand-Up India</p>
+          <p class="mt-2 text-sm text-gray-700">Loans for women entrepreneurs.</p>
+        </div>
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">Google’s Women Will</p>
+          <p class="mt-2 text-sm text-gray-700">Digital training for women.</p>
+        </div>
+        <div class="rounded-lg border p-5">
+          <p class="font-semibold">SHEROES & WEConnect</p>
+          <p class="mt-2 text-sm text-gray-700">Networking for women in business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions -->
+  <section id="solutions" class="py-12 sm:py-16 bg-gray-50">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold">Solutions and strategies</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Access to finance</p>
+          <p class="mt-2 text-sm text-gray-700">Women-focused schemes and loans.</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Skill development</p>
+          <p class="mt-2 text-sm text-gray-700">Digital education and entrepreneurship training.</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Mentorship networks</p>
+          <p class="mt-2 text-sm text-gray-700">Communities and role models.</p>
+        </div>
+        <div class="rounded-lg border bg-white p-5">
+          <p class="font-semibold">Inclusive policies</p>
+          <p class="mt-2 text-sm text-gray-700">Flexible work and supportive culture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prototype -->
+  <section id="prototype" class="py-12 sm:py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold">Our prototype</h2>
+      <p class="mt-3 text-gray-700">
+        Explore platforms that support women entrepreneurs:
+      </p>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2">
+        <a href="https://www.womenentrepreneursindia.com/" target="_blank" class="group rounded-lg border p-5 hover:shadow-md transition">
+          <p class="font-semibold group-hover:text-brand-700">Women Entrepreneurs India</p>
+          <p class="mt-2 text-sm text-gray-700">Resources, events, and guidance.</p>
+        </a>
+        <a href="https://wep.gov.in/" target="_blank" class="group rounded-lg border p-5 hover:shadow-md transition">
+          <p class="font-semibold group-hover:text-brand-700">Women Entrepreneurship Platform (WEP)</p>
+          <p class="mt-2 text-sm text-gray-700">Government-backed support and tools.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to action -->
+  <section class="py-12 sm:py-16 bg-brand-600">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center text-white">
+      <h2 class="text-2xl sm:text-3xl font-bold">“When women innovate, economies grow stronger.”</h2>
+      <p class="mt-3 text-brand-100">Join the movement. Mentor, invest, and champion women founders.</p>
+      <a href="#contact" class="mt-6 inline-flex items-center rounded-md bg-white px-5 py-2 text-brand-700 font-semibold hover:bg-brand-100">Get in touch</a>
+    </div>
+  </section>
+
+ <!-- Contact -->
+<section id="contact" class="py-12 sm:py-16">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-2xl font-bold">Contact</h2>
+    <p class="mt-4 text-gray-700">
+      To contact <span class="font-semibold text-brand-600">cys-agroup-5@gmail.com</span>
+    </p>
+    <p class="mt-2 text-gray-700">
+      📞 Contact Number: <span class="font-semibold">9006589800</span>
+    </p>
+  </div>
+</section>
+
+ <!-- Footer -->
+<footer class="border-t bg-gray-50">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+      
+      <!-- Left side -->
+      <p class="text-sm text-gray-600">
+        © 2025 Women Entrepreneurship. All rights reserved.
+      </p>
+
+      <!-- Team list -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-800 mb-2">Our Team</h3>
+        <ul class="space-y-1 text-sm text-gray-600">
+            <li>Lead by:- Ayush jha(0251CYS120)</li>
+          <li>Aryan Singh</li>
+          <li>Aryan Tomar</li>
+          <li>Ashirwad Tiwari</li>
+          <li>Ashish Kumar</li>
+          <li>Ashish Partap Singh</li>
+          <li>Ayush Dwivedi</li>
+        </ul>
+      </div>
+
+      <!-- Quick links -->
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#intro" class="hover:text-brand-600">Intro</a>
+        <a href="#solutions" class="hover:text-brand-600">Solutions</a>
+        <a href="#contact" class="hover:text-brand-600">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Dark mode toggle -->
+  <script>
+    const html = document.documentElement;
+    const btn = document.getElementById('themeToggle');
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    btn.addEventListener('click', () => {
+      const isDark = html.classList.toggle('dark');
+      document.body.classList.toggle('bg-gray-900', isDark);
+      document.body.classList.toggle('text-gray-100', isDark);
+      btn.textContent = isDark ? 'Light' : 'Dark';
+    });
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- Minimal dark styles (utility classes still work) -->
+  <style>
+    .dark .border { border-color: rgb(55 65 81 / 1) } /* gray-700 */
+    .dark .bg-white { background-color: #111827 }      /* gray-900 */
+    .dark .text-gray-700 { color: #d1d5db }           /* gray-300 */
+    .dark .text-gray-900 { color: #f9fafb }           /* gray-50 */
+    .dark .hover\:bg-gray-50:hover { background-color: #1f2937 } /* gray-800 */
+    .dark .bg-gray-50 { background-color: #0b1220 }   /* custom dark section */
+  </style>
+</body>
+</html>
